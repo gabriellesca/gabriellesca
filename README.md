@@ -2,7 +2,7 @@
 
 **Junior QA Analyst** based in São Paulo, Brazil.
 
-I test web apps manually, write test cases and bug reports that a developer can actually use, and I'm learning test automation with Cypress. I have a degree in Systems Analysis and Development and a postgraduate specialization in Software Engineering focused on Quality and Testing.
+I test web apps manually, write test cases and bug reports that a developer can actually use, and I'm learning test automation with Cypress. I have a degree in Systems Analysis and Development and I'm finishing a postgraduate specialization in Software Engineering focused on Quality and Testing (December 2026).
 
 Most of my recent work has been evaluating AI model outputs and search results for companies like TELUS Digital and Appen. The job is basically QA with a different name: long guidelines, edge cases everywhere, and every decision needs a written justification. It taught me to be consistent and to explain why something is wrong, not just that it is.
 
@@ -25,7 +25,7 @@ I'm looking for remote or hybrid (São Paulo) roles as a QA Analyst, junior or i
 
 ## Languages
 
-Portuguese (native) · English (B2)
+Portuguese (native) · English (C1)
 
 ## Contact
 
