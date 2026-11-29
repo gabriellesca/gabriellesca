@@ -1,54 +1,32 @@
-# Hi, I'm Gabrielle Simone! 👋
+# Hi, I'm Gabrielle 👋
 
-### Full Stack Developer | Quality Engineering Focus
+**Junior QA Analyst** based in São Paulo, Brazil.
 
-I'm a developer passionate about the full application lifecycle — from database modeling to building reactive interfaces. I hold a degree in Systems Analysis and Development and am completing a postgraduate specialization in Software Engineering with emphasis on Quality and Testing.
+I test web apps manually, write test cases and bug reports that a developer can actually use, and I'm learning test automation with Cypress. I have a degree in Systems Analysis and Development and a postgraduate specialization in Software Engineering focused on Quality and Testing.
 
-Based in São Paulo, Brazil, I build solutions focused on performance and reliability. Currently seeking remote opportunities in QA, Frontend Development, and Technical Support.
+Most of my recent work has been evaluating AI model outputs and search results for companies like TELUS Digital and Appen. The job is basically QA with a different name: long guidelines, edge cases everywhere, and every decision needs a written justification. It taught me to be consistent and to explain why something is wrong, not just that it is.
 
----
+I'm looking for remote or hybrid (São Paulo) roles as a QA Analyst, junior or internship level.
 
-## 🎯 What I do
+## Where to start
 
-- **Frontend:** Building reactive SPAs with React, state management (Context API), and REST API consumption.
-- **Backend & Data:** Relational database modeling (MySQL/PostgreSQL), structured API design, and data manipulation.
-- **Quality Engineering:** Test case design, structured bug reporting, manual testing, and automation (Cypress).
-- **Tools & Workflow:** Hands-on experience with Git/GitHub, Linux (Bash), and agile methodologies.
+- [qa-buscador-filmes](https://github.com/gabriellesca/qa-buscador-filmes): test cases and a bug report for my movie search app. The genre filter bug I found is still open, with the cause documented.
+- [loja-fake](https://github.com/gabriellesca/loja-fake): React store with cart, login and favorites, built with Context API.
+- [b2bflow-challenge](https://github.com/gabriellesca/b2bflow-challenge): Python script that reads contacts from Supabase and sends WhatsApp messages through Z-API (take-home challenge).
+- [loja-database](https://github.com/gabriellesca/loja-database): MySQL database for an online store, with ER diagram, views and queries.
 
----
+## Tools I use
 
-## 🛠️ My Stack
+**Testing:** manual testing, test case design, bug reporting, Cypress (learning), Postman
 
-**Front-end & UI**
+**Code:** JavaScript, React, HTML/CSS, Python, SQL (MySQL, PostgreSQL), a bit of Java and PHP from college
 
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+**Other:** Git/GitHub, Linux (Bash), Supabase, agile workflows
 
-**Back-end & Database**
+## Languages
 
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
-![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+Portuguese (native) · English (B2)
 
-**QA & Infra**
+## Contact
 
-![Cypress](https://img.shields.io/badge/Cypress-17202C?style=for-the-badge&logo=cypress&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-
----
-
-## 📬 Let's connect!
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/gabriellesca)
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=github&logoColor=white)](https://gabriellesca.github.io/meu-portfolio)
-[![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:gabysimonegaby@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/gabriellesca) · [Portfolio](https://gabriellesca.github.io/meu-portfolio) · gabysimonegaby@gmail.com
